@@ -1,0 +1,12 @@
+{
+  "name": "zelvox-panel-pro",
+  "version": "2.5.0",
+  "main": "server.ts",
+  "scripts": {
+    "start": "node server.ts",
+    "dev": "tsx server.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
